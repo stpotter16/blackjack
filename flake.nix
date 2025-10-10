@@ -1,3 +1,4 @@
+# Comes from - https://pyproject-nix.github.io/pyproject.nix/templates.html#impure
 {
   description = "Teach the computer to play blackjack";
 
@@ -28,6 +29,8 @@
               unset PYTHONPATH
               uv sync
               . .venv/bin/activate
+              echo "UV: $(uv --version)"
+              echo "$(python --version)"
             '';
           };
         }
